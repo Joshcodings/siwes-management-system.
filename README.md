@@ -28,7 +28,7 @@ An end-to-end, intelligent web application designed for tertiary institutions (s
   1. *Technical Work Performed*
   2. *Tools, Software & Infrastructure Utilized*
   3. *Competencies Gained & Skill Application*
-  4. *Industry Standards & Safety Compliance*
+  4. Industry Standards & Safety Compliance
 
 ### 💡 4. Real-Time AI Career Advisor
 - **Personalized Career Guidance**: Analyzes real-world student work entries and assigned placement data to provide actionable career advice, technical tools to master, and SIWES defense preparation strategies.
