@@ -26,7 +26,7 @@ An end-to-end, intelligent web application designed for tertiary institutions (s
 ### ✨ 3. AI Weekly Logbook Assistant & Refiner
 - **ITF-Compliant Formatting**: Converts raw student notes into a structured 4-part technical report:
   1. *Technical Work Performed*
-  2. *Tools, Software & Infrastructure Utilized*
+  2. Tools, Software & Infrastructure Utilized
   3. Competencies Gained & Skill Application
   4. Industry Standards & Safety Compliance
 
