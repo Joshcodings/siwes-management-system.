@@ -57,7 +57,7 @@ An end-to-end, intelligent web application designed for tertiary institutions (s
 
 ### Prerequisites
 - **Node.js**: v18.0.0 or higher.
-- **npm**: v9.0.0 or higher
+- **npm**: v9.0.0 or higher.
 - **Python**: 3.8+ (optional, for standalone `ai_engine.py`)
 
 ### 1. Clone & Install Dependencies
