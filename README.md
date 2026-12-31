@@ -47,8 +47,8 @@ An end-to-end, intelligent web application designed for tertiary institutions (s
 ## 🛠️ Technology Stack
 
 - **Frontend**: React 19, TypeScript, Vite, TailwindCSS 4, Lucide Icons, Framer Motion, Leaflet (Interactive Maps), Recharts, jsPDF
-- **Backend**: Express.js (Node.js), TypeScript, Multer (File Uploads), Nodemailer (SMTP)
-- **Database**: SQLite (`better-sqlite3`) & PostgreSQL (`pg`) support
+- **Backend**: Express.js (Node.js), TypeScript, Multer (File Uploads), Nodemailer (SMTP).
+- **Database**: SQLite (`better-sqlite3`) & PostgreSQL (`pg`) support.
 - **AI Integration**: `@google/genai` (Google Gemini API), Python 3 AI Analytics (`ai_engine.py`)
 
 ---
